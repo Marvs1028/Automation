@@ -1,0 +1,67 @@
+# ⚙️ Project: PEAT Form Automated Email Sender
+
+**Platform:** [Make.com (Integromat)](https://www.make.com/)  
+**Tools Used:** Google Sheets · Gmail · Make Tools Module  
+
+---
+
+## 🔍 Overview
+
+This automation was created to **automatically send the PEAT form** to recipients based on scheduled dates stored in a Google Sheet.  
+The workflow ensures that each recipient receives the form **exactly on their scheduled date**, without manual checking or sending.
+
+---
+
+## 🧩 Workflow Process
+
+### 1. Set Variable (Current Date)
+- The scenario starts by storing the **current date** as a variable.  
+- This serves as the reference point for matching scheduled PEAT form sending dates.
+
+### 2. Google Sheets (Search Rows)
+- The automation searches a Google Sheet containing recipient details and their assigned PEAT sending dates.  
+- If any row has a date that **matches today’s date**, it retrieves the corresponding email address.
+
+### 3. Set Variable (Prepare Email Data)
+- Once a match is found, the relevant details (such as recipient name and email) are stored as variables for use in the email.
+
+### 4. Gmail (Send Email)
+- An email containing the **PEAT form** or relevant details is automatically sent to the matched recipient via Gmail.  
+- This ensures timely and accurate form dispatch.
+
+### 5. Ignore (End Process)
+- If there are no dates matching today’s date, the scenario ends automatically.
+
+---
+
+## 🚀 Outcome
+
+- **Fully automated PEAT form dispatching** based on schedule.  
+- **Eliminated manual monitoring** of Google Sheet data.  
+- **Increased accuracy** — forms are sent exactly on their intended date.  
+- **Improved efficiency** for administrative teams.
+
+---
+
+## 📸 Screenshot
+
+![PEAT Form Automation Workflow](your_image_link_here)
+
+> Screenshot: Make.com scenario showing the workflow for PEAT form automation.
+
+---
+
+## 💡 Key Takeaways
+
+- Built a **no-code automation** workflow using Make.com.  
+- Implemented **dynamic date matching** with Google Sheets.  
+- Automated **personalized email dispatching** with Gmail.  
+- Demonstrated **data-driven workflow design** and process optimization.
+
+---
+
+### 🧠 Skills Highlighted
+
+`Automation` · `Workflow Design` · `Google Sheets API` · `Email Automation` · `Make.com` · `Process Optimization`
+
+---
